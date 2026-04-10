@@ -1,0 +1,55 @@
+# Built objects and intermediate files
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Local configuration files (don't share these!)
+local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ files
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+*.ipr
+*.iws
+
+# Log files
+*.log
+
+# Mac folder files
+.DS_Store
+
+# Mobile Tools (Testing)
+/captures/
+
+# Google Services (Agar aap Firebase use kar rahe hain aur secret rakhna chahte hain)
+# google-services.json
+
+# Keystore files (NEVER share your signing keys)
+*.jks
+*.keystore
+*.pk8
+*.p12
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Gradle and Build
+.gradle/
+build/
+
+# Local configuration
+local.properties

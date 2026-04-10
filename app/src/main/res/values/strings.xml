@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AutomobilePartsApp</string>
+
+    <string-array name="order_status_list">
+        <item>In Progress</item>
+        <item>Shipped</item>
+        <item>Delivered</item>
+        <item>Cancelled</item>
+    </string-array>
+
+    <string name="default_web_client_id">
+        143569123868-g6o0r1q3g5h4hpisuq4g4a7ohid1feva.apps.googleusercontent.com
+    </string>
+
+
+</resources>

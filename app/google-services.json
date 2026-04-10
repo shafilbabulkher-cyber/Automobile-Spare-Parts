@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "143569123868",
+    "firebase_url": "https://automobileparts-1501a-default-rtdb.firebaseio.com",
+    "project_id": "automobileparts-1501a",
+    "storage_bucket": "automobileparts-1501a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143569123868:android:04bc32c0b4804e504bfdd9",
+        "android_client_info": {
+          "package_name": "com.example.automobilepartsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "143569123868-r80a4q5o3n2o6r5hastp6pkpuej6uf9r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.automobilepartsapp",
+            "certificate_hash": "582456d3e3131bd53b8174014cf03b623b3031ad"
+          }
+        },
+        {
+          "client_id": "143569123868-g6o0r1q3g5h4hpisuq4g4a7ohid1feva.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc0RHF75aeIhm5MWwqoorlYH-t9jVgVoo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "143569123868-g6o0r1q3g5h4hpisuq4g4a7ohid1feva.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

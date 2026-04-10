@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AutomobilePartsApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F172A</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#38BDF8</item>
+        <item name="android:statusBarColor">#0F172A</item>
+    </style>
+
+    <style name="CircleImage" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="App.CustomIndicator" parent="">
+        <item name="android:color">#334155</item>
+    </style>
+</resources>
